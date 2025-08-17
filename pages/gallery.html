@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery - Kigali Little Stars Nursery</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff0f5;
+    }
+    header {
+      background: #bb64b4;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    nav .main-nav {
+      display: flex;
+      gap: 20px;
+    }
+    nav .main-nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+    nav .main-nav a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-2px);
+    }
+    nav .auth-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    nav .auth-links a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.1);
+      margin-left: auto;
+    }
+    nav .auth-links a:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+    main {
+      padding: 120px 20px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px 0;
+      background: linear-gradient(135deg, #fffbe0 0%, #fff 100%);
+      border-radius: 20px;
+      margin-bottom: 40px;
+      margin-top: 100px;
+    }
+    .hero h1 {
+      color: #bb64b4;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    section {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    h2 {
+      color: #bb64b4;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .gallery-item:hover {
+      transform: scale(1.02);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .gallery-item figcaption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 15px;
+      background: linear-gradient(transparent, rgba(0,0,0,0.7));
+      color: white;
+      font-size: 1.1em;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .gallery-item:hover figcaption {
+      background: linear-gradient(transparent, rgba(0,0,0,0.9));
+      transform: translateY(-10px);
+    }
+    .gallery-item .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255,255,255,0.1);
+      transition: all 0.3s ease;
+    }
+    .gallery-item:hover .overlay {
+      background: rgba(255,255,255,0.3);
+    }
+    footer {
+      background: #bb64b4;
+      color: white;
+      text-align: center;
+      padding: 40px 20px 20px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+    .footer-section h3 {
+      color: white;
+      margin-bottom: 15px;
+      font-size: 1.2em;
+    }
+    .footer-section p {
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 10px;
+    }
+    .social-links {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    .social-links a {
+      color: white;
+      font-size: 1.5em;
+      transition: all 0.3s ease;
+    }
+    .social-links a:hover {
+      color: #fffbe0;
+      transform: translateY(-3px);
+    }
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <svg width="60" height="60" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="40" fill="#fffbe0" stroke="#bb64b4" stroke-width="5"/>
+        <path d="M50 20a30 30 0 1 1 0 60 30 30 0 0 1 0-60z" fill="none" stroke="#bb64b4" stroke-width="5"/>
+        <circle cx="50" cy="50" r="15" fill="#bb64b4"/>
+        <path d="M50 35l-10 10 20 0 -10 10" stroke="#fffbe0" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <nav>
+      <div class="main-nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="auth-links">
+        <a href="../login.php">Login</a>
+        <a href="../register.php">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Our Gallery</h1>
+      <p>Capturing the joy of learning and growing</p>
+    </div>
+
+    <section>
+      <h2>Memorable Moments</h2>
+      <p>Experience the vibrant atmosphere of our school through these photos. From creative arts to outdoor adventures, each image tells a story of learning and growth.</p>
+      
+      <div class="gallery">
+        <figure class="gallery-item">
+          <img src="../assets/images/hppy2.jpg" alt="Painting Activity">
+          <div class="overlay"></div>
+          <figcaption>Creative Arts Time</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="../assets/images/d.jpg" alt="Outdoor Play">
+          <div class="overlay"></div>
+          <figcaption>Playground Fun</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="../assets/images/kids.jpg" alt="Group Reading">
+          <div class="overlay"></div>
+          <figcaption>Story Circle with Friends</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="../assets/images/c.jpg" alt="Music Class">
+          <div class="overlay"></div>
+          <figcaption>Music & Movement</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="../assets/images/diff.jpg" alt="Science Activity">
+          <div class="overlay"></div>
+          <figcaption>Little Scientists</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="../assets/images/WhatsApp Image 2025-05-17 at 16.15.26_8e653c02.jpg" alt="Class Celebration">
+          <div class="overlay"></div>
+          <figcaption>Birthday Celebration</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Kigali Little Stars Nursery</h3>
+        <p>Where learning is fun and growth is celebrated</p>
+      </div>
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Kigali Little Stars Nursery. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

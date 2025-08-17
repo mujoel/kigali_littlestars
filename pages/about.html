@@ -1,0 +1,283 @@
+<!-- Save as about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - Bright Beginnings</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff0f5;
+    }
+    .header {
+      background: #bb64b4;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .header nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    nav .main-nav {
+      display: flex;
+      gap: 20px;
+    }
+    nav .main-nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+    nav .main-nav a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-2px);
+    }
+    nav .auth-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    nav .auth-links a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.1);
+      margin-left: auto;
+    }
+    nav .auth-links a:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+    .about-section {
+      padding: 120px 20px 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #fffbe0 0%, #fff 100%);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(187, 100, 180, 0.1);
+    }
+    .text-content {
+      color: #333;
+      padding: 20px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .text-content h2 {
+      color: #bb64b4;
+      margin-bottom: 20px;
+      font-size: 2.5em;
+    }
+    .text-content p {
+      line-height: 1.8;
+      margin-bottom: 25px;
+      font-size: 1.1em;
+    }
+    .image-content {
+      position: relative;
+      width: 100%;
+      padding: 20px;
+    }
+    .image-content img {
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+      transform: translateY(-10px);
+      transition: transform 0.3s ease;
+    }
+    .image-content img:hover {
+      transform: translateY(-20px);
+    }
+    .core-values {
+      background: linear-gradient(45deg, #fffbe0 0%, #fff 100%);
+      padding: 40px;
+      border-radius: 20px;
+      margin-top: 40px;
+      box-shadow: 0 10px 30px rgba(187, 100, 180, 0.1);
+    }
+    .core-values h2 {
+      color: #bb64b4;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      margin-top: 30px;
+    }
+    .value-card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s ease;
+      border: 1px solid rgba(187, 100, 180, 0.1);
+    }
+    .value-card:hover {
+      transform: translateY(-10px);
+    }
+    .value-card h3 {
+      color: #bb64b4;
+      margin-bottom: 15px;
+      font-size: 1.5em;
+    }
+    footer {
+      background: #bb64b4;
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+      font-size: 1.2em;
+    }
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-bottom: 20px;
+      padding: 20px;
+    }
+    .social-icon {
+      background: rgba(255, 255, 255, 0.9);
+      color: #bb64b4;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .social-icon i {
+      font-size: 1.3em;
+    }
+    .social-icon:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+      background: #bd629f;
+      color: white;
+      border-color: #bd629f;
+    }
+    @media (max-width: 768px) {
+      .about-content {
+        grid-template-columns: 1fr;
+      }
+      .header nav {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">
+      <svg width="60" height="60" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="40" fill="#fffbe0" stroke="#bb64b4" stroke-width="5"/>
+        <path d="M50 20a30 30 0 1 1 0 60 30 30 0 0 1 0-60z" fill="none" stroke="#bb64b4" stroke-width="5"/>
+        <circle cx="50" cy="50" r="15" fill="#bb64b4"/>
+        <path d="M50 35l-10 10 20 0 -10 10" stroke="#fffbe0" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <nav>
+      <div class="main-nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="classes.html">Classes</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="auth-links">
+        <a href="../login.php">Login</a>
+        <a href="../register.php">Register</a>
+      </div>
+    </nav>
+  </div>
+  <div class="about-section">
+    <div class="about-content">
+      <div class="text-content">
+        <h2>Welcome to Kigali Little Stars</h2>
+        <p>Where young minds shine bright in a safe, fun, and nurturing environment! Nestled in the vibrant district of Kigali Gasabo, our preschool is dedicated to fostering the growth and development of children from their earliest years. Inspired by the beauty and resilience of our Rwandan community, we provide a foundation for lifelong learning through a curriculum that blends creativity, play, and local cultural values.</p>
+        <p>At Kigali Little Stars, we believe every child is a unique star with endless potential. Our caring, certified teachers are passionate about early childhood education, offering personalized attention to help each child thrive. We emphasize a safe and stimulating environment, featuring modern classrooms and outdoor spaces designed for exploration and joy, all set against the scenic backdrop of Gasabo.</p>
+        <p>Our mission is to nurture brave and adventurous learners, reflecting Rwanda's spirit of "Intrepidness" – the courage to try new things and grow. Through engaging activities, music, and storytelling rooted in Kigali traditions, we prepare children for a bright future while celebrating their individuality.</p>
+        <p>Join us on this exciting journey in Kigali Gasabo, and let's build a strong foundation together!</p>
+      </div>
+      <div class="image-content">
+        <img src="../assets/images/n2.jpg" alt="Kigali Little Stars Nursery School">
+      </div>
+    </div>
+
+    <div class="core-values">
+      <h2>Our Core Values</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <h3>Respect and Kindness</h3>
+          <p>We foster an environment of mutual respect and kindness for all children and staff.</p>
+        </div>
+        <div class="value-card">
+          <h3>Safety First</h3>
+          <p>The safety and well-being of our children is our top priority.</p>
+        </div>
+        <div class="value-card">
+          <h3>Parent Partnership</h3>
+          <p>We work closely with parents to support their child's development.</p>
+        </div>
+        <div class="value-card">
+          <h3>Cultural Heritage</h3>
+          <p>We celebrate and incorporate Rwandan cultural values in our teaching.</p>
+        </div>
+        <div class="value-card">
+          <h3>Innovation</h3>
+          <p>We embrace modern teaching methods and technology to enhance learning.</p>
+        </div>
+        <div class="value-card">
+          <h3>Community Engagement</h3>
+          <p>We actively involve the local community in our educational programs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="social-links">
+      <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+    </div>
+    <p>&copy; 2025 Kigali Little Stars</p>
+  </footer>
+</body>
+</html>

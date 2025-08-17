@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Test - Owen Bright School</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .image-item {
+            text-align: center;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #fafafa;
+        }
+        .image-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .image-item p {
+            margin: 10px 0 0 0;
+            font-size: 12px;
+            color: #666;
+        }
+        .status {
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <h1>Image Loading Test</h1>
+    <p>This page tests if all images in the Owen Bright School project are loading correctly.</p>
+    
+    <div class="test-section">
+        <h2>Home Page Images</h2>
+        <div class="image-grid">
+            <div class="image-item">
+                <img src="assets/images/n2.jpg" alt="n2.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>n2.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>Gallery Images</h2>
+        <div class="image-grid">
+            <div class="image-item">
+                <img src="assets/images/hppy2.jpg" alt="hppy2.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>hppy2.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/d.jpg" alt="d.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>d.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/kids.jpg" alt="kids.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>kids.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/c.jpg" alt="c.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>c.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/diff.jpg" alt="diff.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>diff.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/WhatsApp Image 2025-05-17 at 16.15.26_8e653c02.jpg" alt="WhatsApp Image" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>WhatsApp Image</p>
+                <div class="status">Loading...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>Program Images</h2>
+        <div class="image-grid">
+            <div class="image-item">
+                <img src="assets/images/1.jpg" alt="1.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>1.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/happ.jpg" alt="happ.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>happ.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>Other Images</h2>
+        <div class="image-grid">
+            <div class="image-item">
+                <img src="assets/images/exterior.jpg" alt="exterior.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>exterior.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/fine picture.jpg" alt="fine picture.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>fine picture.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+            <div class="image-item">
+                <img src="assets/images/n1.jpg" alt="n1.jpg" onload="this.parentElement.querySelector('.status').className='status success'; this.parentElement.querySelector('.status').textContent='Loaded'" onerror="this.parentElement.querySelector('.status').className='status error'; this.parentElement.querySelector('.status').textContent='Failed'">
+                <p>n1.jpg</p>
+                <div class="status">Loading...</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add a summary after all images load
+        setTimeout(() => {
+            const successCount = document.querySelectorAll('.status.success').length;
+            const errorCount = document.querySelectorAll('.status.error').length;
+            const totalCount = document.querySelectorAll('.status').length;
+            
+            const summary = document.createElement('div');
+            summary.className = 'test-section';
+            summary.innerHTML = `
+                <h2>Test Summary</h2>
+                <p><strong>Total Images:</strong> ${totalCount}</p>
+                <p><strong>Successfully Loaded:</strong> <span style="color: green;">${successCount}</span></p>
+                <p><strong>Failed to Load:</strong> <span style="color: red;">${errorCount}</span></p>
+                <p><strong>Success Rate:</strong> ${Math.round((successCount / totalCount) * 100)}%</p>
+            `;
+            document.body.appendChild(summary);
+        }, 3000);
+    </script>
+</body>
+</html> 

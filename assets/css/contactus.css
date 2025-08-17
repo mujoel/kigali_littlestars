@@ -1,0 +1,82 @@
+body {
+  font-family: Georgia, serif;
+  background-color: #e0ffff;
+  margin: 0;
+}
+
+header, footer {
+  background-color: #00ced1;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.contact-info {
+  background: #f0f8ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  margin-bottom: 10px;
+}
+
+.contact-form {
+  background: #f5fffa;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width:20%;
+  height: 10%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form input[type="submit"] {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #00ced1;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+  background-color: #009ea1;
+}

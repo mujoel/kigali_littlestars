@@ -1,0 +1,26 @@
+body {
+  background: #f0f8ff;
+  font-family: Tahoma, sans-serif;
+}
+header, footer {
+  background: #1e90ff;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+nav {
+  text-align: center;
+}
+nav a {
+  color: #00008b;
+  margin: 0 10px;
+  text-decoration: none;
+}
+section {
+  padding: 20px;
+  text-align: center;
+}
+section img {
+  width: 30%;
+  border-radius: 12px;
+}
